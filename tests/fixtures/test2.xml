@@ -1,0 +1,54 @@
+﻿<wap-provisioningdoc>
+  <characteristic version="11.5" type="Wi-Fi">
+    <characteristic type="System">
+      <parm name="WiFiAction" value="enable" />
+      <parm name="WifiVerbose" value="0" />
+      <parm name="WifiWakeup" value="1" />
+    </characteristic>
+    <parm name="UseRegulatory" value="0" />
+    <parm name="UseDiagnosticOptions" value="0" />
+    <parm name="UseAdvancedOptions" value="0" />
+    <parm name="NetworkAction" value="Disconnect" />
+    <characteristic type="network-profile">
+      <parm name="SSID" value="test1" />
+    </characteristic>
+    <parm name="UseHotspotOptions" value="0" />
+  </characteristic>
+  <characteristic version="11.5" type="Wi-Fi">
+    <characteristic type="System">
+      <parm name="WiFiAction" value="enable" />
+      <parm name="WifiVerbose" value="0" />
+      <parm name="WifiWakeup" value="1" />
+    </characteristic>
+    <parm name="UseRegulatory" value="0" />
+    <parm name="UseDiagnosticOptions" value="0" />
+    <parm name="UseAdvancedOptions" value="0" />
+    <parm name="NetworkAction" value="Add" />
+    <characteristic type="network-profile">
+      <parm name="SSID" value="TEST1" />
+      <parm name="SecurityMode" value="1" />
+      <parm name="WPAModePersonal" value="2" />
+      <characteristic type="key-details">
+        <parm name="KeyType" value="Passphrase" />
+        <parm name="ProtectKey" value="1" />
+        <parm name="PassphraseWPAEncrypted" value="&amp;#1272&amp;#127AWiD08zOTWL/a2z95gvTLYPML4AFQpudgcLCsQEMecMe+fRxuLPrdth3jDOUntQZWfmQVkcqxpyHFn+6ek4b0swtq1uxV0XRWeg6B1xX25hFeYbf8FmzUsrNIpA/CasbZXifctSPhcrzz+0iwstdFAASxP/nx18KdXseer/kDZlswqCpqxsiG7cn1erDeIZfzpKGQd2GXlCb+aZbUHgYLf7ycW4HtLiuJYlHm8gfMFbFr1onqrg1VZRTgwZPDwCK0UXTuIouWo5ovYn+uVHdEQdlSlpJ8KmFhRJh7eHPXvnsY09BxwsrJaOEw5ITe4LHPDAmg6W8jOJU9tdQx0KSJQ==" />
+      </characteristic>
+      <parm name="UseDHCP" value="1" />
+      <parm name="UseProxy" value="0" />
+    </characteristic>
+    <parm name="UseHotspotOptions" value="0" />
+  </characteristic>
+  <characteristic version="11.5" type="Wi-Fi">
+    <characteristic type="System">
+      <parm name="WiFiAction" value="enable" />
+    </characteristic>
+    <parm name="UseRegulatory" value="0" />
+    <parm name="UseDiagnosticOptions" value="0" />
+    <parm name="UseAdvancedOptions" value="0" />
+    <parm name="NetworkAction" value="Connect" />
+    <characteristic type="network-profile">
+      <parm name="SSID" value="TEST1" />
+    </characteristic>
+    <parm name="UseHotspotOptions" value="0" />
+  </characteristic>
+</wap-provisioningdoc>

@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Erzeugte Blätter und dekodierte Inhalte enthalten Zugangsdaten im Klartext
+out/
+analysis/
+samples/*
+!samples/README.md
+
+# Schlüssel und echte Konfigurationen gehören nie ins Repo
+*.key
+*.pem
+secrets/
+*.db
+*.zip
+
+# Interne Prüfliste, nicht veröffentlichen
+VOR_VEROEFFENTLICHUNG.md

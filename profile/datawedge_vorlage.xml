@@ -1,0 +1,37 @@
+<!--
+  DataWedge-Profil pretixScan einspielen (einmalig je Geraet, wiederholbar).
+  Braucht eine bestehende Netzverbindung: erst das WLAN-Blatt scannen.
+  Loescht die Profile pretix und pretixScan und laedt dw\dwprofile_pretixScan.zip
+  in den Autoimport-Ordner. Erst NACH dem Verbinden von pretixSCAN mit pretix anwenden.
+  TODO: ArchiveSourceURI = Adresse der ZIP. Am Geraet ungeprueft.
+-->
+<wap-provisioningdoc>
+  <characteristic version="10.5" type="Intent">
+    <parm name="Action" value="Broadcast" />
+    <parm name="ActionName" value="com.symbol.datawedge.api.ACTION" />
+    <characteristic type="Extra">
+      <parm name="ExtraType" value="string" />
+      <parm name="ExtraName" value="com.symbol.datawedge.api.DELETE_PROFILE" />
+      <parm name="ExtraValue" value="pretix" />
+    </characteristic>
+  </characteristic>
+  <!-- Auch das eigene Profil löschen, damit das Blatt wiederholbar ist
+       (Import über ein vorhandenes Profil lässt die ADF-Aktionen weg). -->
+  <characteristic version="10.5" type="Intent">
+    <parm name="Action" value="Broadcast" />
+    <parm name="ActionName" value="com.symbol.datawedge.api.ACTION" />
+    <characteristic type="Extra">
+      <parm name="ExtraType" value="string" />
+      <parm name="ExtraName" value="com.symbol.datawedge.api.DELETE_PROFILE" />
+      <parm name="ExtraValue" value="pretixScan" />
+    </characteristic>
+  </characteristic>
+  <!-- ZIP: dw\dwprofile_pretixScan.zip (enthält dwprofile_pretixScan.db) -->
+  <characteristic version="11.3" type="FileMgr">
+    <parm name="FileAction" value="9" />
+    <characteristic type="file-details">
+      <parm name="ArchiveTargetPathAndFolderName" value="/enterprise/device/settings/datawedge/autoimport" />
+      <parm name="ArchiveSourceURI" value="TODO" />
+    </characteristic>
+  </characteristic>
+</wap-provisioningdoc>

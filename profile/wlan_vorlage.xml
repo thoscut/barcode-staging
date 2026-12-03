@@ -1,0 +1,42 @@
+<!--
+  WLAN anlegen und verbinden (wird regelmaessig neu erzeugt).
+  SSID unten anpassen; die Passphrase wird beim Erzeugen abgefragt.
+  WPAModePersonal: 2 = WPA2/WPA3, 5 = WPA3 (beide belegt).
+-->
+<wap-provisioningdoc>
+  <characteristic version="11.5" type="Wi-Fi">
+    <characteristic type="System">
+      <parm name="WiFiAction" value="enable" />
+    </characteristic>
+    <parm name="UseRegulatory" value="0" />
+    <parm name="UseDiagnosticOptions" value="0" />
+    <parm name="UseAdvancedOptions" value="0" />
+    <parm name="NetworkAction" value="Add" />
+    <characteristic type="network-profile">
+      <parm name="SSID" value="BeispielNetz" />
+      <parm name="SecurityMode" value="1" />
+      <parm name="WPAModePersonal" value="2" />
+      <characteristic type="key-details">
+        <parm name="KeyType" value="Passphrase" />
+        <parm name="ProtectKey" value="1" />
+        <parm name="PassphraseWPAEncrypted" value="wird abgefragt" />
+      </characteristic>
+      <parm name="UseDHCP" value="1" />
+      <parm name="UseProxy" value="0" />
+    </characteristic>
+    <parm name="UseHotspotOptions" value="0" />
+  </characteristic>
+  <characteristic version="11.5" type="Wi-Fi">
+    <characteristic type="System">
+      <parm name="WiFiAction" value="enable" />
+    </characteristic>
+    <parm name="UseRegulatory" value="0" />
+    <parm name="UseDiagnosticOptions" value="0" />
+    <parm name="UseAdvancedOptions" value="0" />
+    <parm name="NetworkAction" value="Connect" />
+    <characteristic type="network-profile">
+      <parm name="SSID" value="BeispielNetz" />
+    </characteristic>
+    <parm name="UseHotspotOptions" value="0" />
+  </characteristic>
+</wap-provisioningdoc>

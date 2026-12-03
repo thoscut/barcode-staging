@@ -1,0 +1,15 @@
+<!-- Löscht das DataWedge-Profil "pretix" per Broadcast an die DataWedge-API.
+     Entspricht: am broadcast -a com.symbol.datawedge.api.ACTION
+                 -es com.symbol.datawedge.api.DELETE_PROFILE pretix
+     Am Gerät ungeprüft (Intent ohne Paket und Klasse). -->
+<wap-provisioningdoc>
+  <characteristic version="10.5" type="Intent">
+    <parm name="Action" value="Broadcast" />
+    <parm name="ActionName" value="com.symbol.datawedge.api.ACTION" />
+    <characteristic type="Extra">
+      <parm name="ExtraType" value="string" />
+      <parm name="ExtraName" value="com.symbol.datawedge.api.DELETE_PROFILE" />
+      <parm name="ExtraValue" value="pretix" />
+    </characteristic>
+  </characteristic>
+</wap-provisioningdoc>
