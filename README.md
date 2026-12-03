@@ -88,4 +88,4 @@ wurde der Bibliothek zxing-cpp (Apache-2.0) entnommen, siehe `tools/pdf417_tabel
 
 ## Lizenz
 
-TODO: Lizenz festlegen (noch nicht entschieden).
+MIT, siehe [LICENSE](LICENSE). Die Software wird ohne Gewähr bereitgestellt.
