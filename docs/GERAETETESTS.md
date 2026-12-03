@@ -1,5 +1,7 @@
 # Gerätetests
 
+[English version](en/device-tests.md)
+
 Tests am 27.11.2026, soweit nicht anders angegeben, mit einem TC27 (Android 13) und zwei TC26 (Android 11,
 DataWedge 11.3.28). Erzeugt wurden die Blätter mit `tools/make_barcodes.py`.
 

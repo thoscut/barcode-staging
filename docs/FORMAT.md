@@ -1,5 +1,7 @@
 # Barcode-Format
 
+[English version](en/format.md)
+
 Stand 27.11.2026. Grundlage sind dekodierte Inhalte selbst erzeugter Barcode-Blätter
 (StageNow 5.23, MX 11.5, nur Test-Zugangsdaten) und einiger öffentlich abrufbarer Blätter
 von 2019–2021 ([QUELLEN.md](QUELLEN.md)). Untersucht wurden nur Barcode-Inhalte und die

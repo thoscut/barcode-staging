@@ -7,9 +7,9 @@ connect a Wi-Fi network, import a DataWedge profile. The barcodes are read by th
 app preinstalled on the devices. Intended for small device fleets without an MDM.
 
 This project is independent and not affiliated with Zebra Technologies. Notes on
-trademarks and licensing (German): [docs/RECHTLICHES.md](docs/RECHTLICHES.md).
+trademarks and licensing: [docs/en/legal.md](docs/en/legal.md).
 
-The user interface, code comments and documentation are in German.
+The user interface and the code comments are in German.
 
 ## Contents
 
@@ -19,15 +19,15 @@ The user interface, code comments and documentation are in German.
 | `tools/make_barcodes.py` | Generate barcodes from a profile XML (Wi-Fi, intent, archive download, DataWedge import). |
 | `tools/decode_barcodes.py`, `reassemble.py`, `dump_tokens.py`, `dump_js.py` | Decode and inspect your own barcode sheets. |
 | `tools/dw_profil_umbenennen.py` | Create a renamed copy of a DataWedge profile export. |
-| `docs/FORMAT.md` | Description of the barcode format. |
-| `docs/GERAETETESTS.md` | What has been tried on real devices and what has not. |
+| `docs/en/format.md` | Description of the barcode format. |
+| `docs/en/device-tests.md` | What has been tried on real devices and what has not. |
 
 ## Status
 
 - Tried on TC26 (Android 11) and TC27 (Android 13): Wi-Fi sheets (add and connect) from
   `wlan_generator.html` and from `make_barcodes.py --format js`.
 - Not tried on a device: intent, archive download, multi-part barcodes. Details in
-  [docs/GERAETETESTS.md](docs/GERAETETESTS.md).
+  [docs/en/device-tests.md](docs/en/device-tests.md).
 - Only what is evidenced by our own test profiles is supported. Anything else stops with
   an error message instead of guessing.
 

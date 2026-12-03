@@ -1,5 +1,7 @@
 # Öffentliche Barcode-Blätter
 
+[English version](en/sources.md)
+
 Abgerufen am 27.11.2026, nur zum Vergleich gelesen. Die Dateien liegen nicht in diesem
 Repository. Sie stammen von Drittanbietern, die damit ihre Fernwartungs-Apps auf
 Zebra-Geräten freischalten, und enthalten keine Zugangsdaten.

@@ -1,5 +1,7 @@
 # Rechtliches
 
+[English version](en/legal.md)
+
 Keine Rechtsberatung. Dieser Text hält fest, was gelesen und wie gearbeitet wurde.
 
 ## Marken
